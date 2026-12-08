@@ -1,5 +1,6 @@
 import { motion, AnimatePresence } from "framer-motion";
 import { useEffect, useRef } from "react";
+import BlurImage from "./BlurImage";
 
 interface PortfolioModalProps {
   isOpen: boolean;
@@ -21,28 +22,23 @@ function PortfolioModal({
   description,
 }: PortfolioModalProps) {
   const touchStartY = useRef(0);
-  const scrollTop = useRef(0);
 
   // Robust scroll lock (fixes iOS Safari too)
   useEffect(() => {
-    if (isOpen) {
-      scrollTop.current = window.scrollY;
-      document.body.style.overflow = "hidden";
-      document.body.style.position = "fixed";
-      document.body.style.top = `-${scrollTop.current}px`;
-      document.body.style.width = "100%";
-    } else {
-      document.body.style.overflow = "";
-      document.body.style.position = "";
-      document.body.style.top = "";
-      document.body.style.width = "";
-      window.scrollTo(0, scrollTop.current);
-    }
+    if (!isOpen) return;
+
+    const scrollY = window.scrollY;
+    document.body.style.overflow = "hidden";
+    document.body.style.position = "fixed";
+    document.body.style.top = `-${scrollY}px`;
+    document.body.style.width = "100%";
+
     return () => {
       document.body.style.overflow = "";
       document.body.style.position = "";
       document.body.style.top = "";
       document.body.style.width = "";
+      window.scrollTo(0, scrollY);
     };
   }, [isOpen]);
 
@@ -97,13 +93,8 @@ function PortfolioModal({
               style={{ overscrollBehavior: "contain", WebkitOverflowScrolling: "touch" } as React.CSSProperties}
             >
               {/* Image */}
-              <div className="relative w-full pb-[52%] bg-stone-100 dark:bg-stone-800">
-                <img
-                  src={imgUrl}
-                  alt={title}
-                  className="absolute inset-0 w-full h-full object-cover"
-                  loading="lazy"
-                />
+              <div className="relative w-full pb-[52%] overflow-hidden bg-stone-100 dark:bg-stone-800">
+                <BlurImage src={imgUrl} alt={title} />
               </div>
 
               {/* Info */}

@@ -1,24 +1,31 @@
 export default [
     {
-        title: 'BLOG APPLICATION',
-        imgUrl: 'https://res.cloudinary.com/dpzfiivmk/image/upload/v1742711133/PortfolioImages/Screenshot_2025-03-23_120915_awjc3b.png',
-        stack: ['.NET 10', 'C#', 'Clean Architecture', 'React.js', 'MSSQL', 'Cloudinary', 'SMTP', 'eSewa Payment', 'Khalti Payment'],
-        link: 'https://github.com/SSujjall/BlogApp',
-        description: 'A blogging platform created with .NET, React.js and Mssql. Deployed in MonsterAsp and Vercel.'
+        title: 'HARATI VENTURES',
+        imgUrl: 'https://res.cloudinary.com/dpzfiivmk/image/upload/v1796730219/3d8592de-b9d1-41b6-bb35-11e225d26ea6.png',
+        stack: ['.NET 10 Web API', 'Microsoft SQL Server', 'React.js', 'Tailwind CSS', 'Email SMTP'],
+        link: 'https://www.harativentures.com/',
+        description: 'A website for a ventures company built using .NET 10 Web API, React.js and Tailwind CSS.'
     },
     {
         title: 'CAFFEOPHILIA',
         imgUrl: 'https://res.cloudinary.com/dpzfiivmk/image/upload/v1764225939/PortfolioImages/Screenshot_2025-11-27_123000_sgpxf8.png',
-        stack: ['React.js', 'Tailwind CSS', 'CPanel'],
+        stack: ['React.js', 'Tailwind CSS'],
         link: 'https://caffeophilia.com/',
-        description: 'Landing page for a coffee shop built using React.js and Tailwind CSS. Deployed in CPanel.'
+        description: 'Landing page for a coffee shop built using React.js and Tailwind CSS.'
+    },
+    {
+        title: 'BLOG APPLICATION',
+        imgUrl: 'https://res.cloudinary.com/dpzfiivmk/image/upload/v1742711133/PortfolioImages/Screenshot_2025-03-23_120915_awjc3b.png',
+        stack: ['.NET 10', 'C#', 'Clean Architecture', 'React.js', 'MSSQL', 'Cloudinary', 'SMTP', 'eSewa Payment', 'Khalti Payment'],
+        link: 'https://github.com/SSujjall/BlogApp',
+        description: 'A blogging platform created with .NET, React.js and Mssql.'
     },
     {
         title: 'ECOMMERCE APPLICATION',
         imgUrl: 'https://res.cloudinary.com/dpzfiivmk/image/upload/v1742715634/PortfolioImages/5327245c-8181-434c-b6d1-e0069407ce9d.png',
         stack: ['.NET 8', 'MVC', 'C#', 'EF Core', 'MSSQL', 'Cloudinary'],
         link: 'https://github.com/SSujjall/EcomMVC',
-        description: 'Ecommerce application built using .NET MVC, EF Core and Mssql. Deployed in MonsterAsp.'
+        description: 'Ecommerce application built using .NET MVC, EF Core and Mssql.'
     },
     {
         title: 'VOTING SYSTEM',
@@ -61,12 +68,5 @@ export default [
         stack: ['.NET 8', 'C#'],
         link: 'https://github.com/SSujjall/UrlShortner',
         description: 'A basic URL shortner made using .NET Web API, MVC for frontend and Microsoft SQL Server.'
-    },
-    {
-        title: 'COFFEE SHOP POS APPLICATION',
-        imgUrl: 'Project3.png',
-        stack: ['.NET 8', 'C#', 'MAUI'],
-        link: 'https://github.com/h4aku/Coffee-POS.git',
-        description: 'A Point of Sale application for coffee shops.'
     },
 ];

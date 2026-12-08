@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import PortfolioModal from "./PortfolioModal";
+import BlurImage from "./BlurImage";
 
 interface PortfolioItemProps {
   title: string;
@@ -52,17 +53,10 @@ function PortfolioItem({
           onMouseEnter={() => setIsHovered(true)}
           onMouseLeave={() => setIsHovered(false)}
         >
-          {!isLoaded && (
-            <div className="absolute inset-0 animate-pulse bg-stone-200 dark:bg-stone-700" />
-          )}
-          <img
+          <BlurImage
             src={imgUrl}
             alt={title}
-            className={`absolute inset-0 w-full h-full object-cover
-                        transition-all duration-500 ease-in-out
-                        ${isLoaded ? "opacity-100" : "opacity-0"}
-                        ${isHovered && window.innerWidth >= 768 ? "blur-sm scale-105" : "scale-100"}`}
-            loading="lazy"
+            className={isHovered && window.innerWidth >= 768 ? "blur-sm scale-105" : "blur-0 scale-100"}
             onLoad={() => setIsLoaded(true)}
           />
 

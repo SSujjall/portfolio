@@ -6,12 +6,20 @@ export default [
       {
         title: "Associate Software Engineer",
         duration: "Aug 2025 - Present",
-        details: []
+        details: [
+          "Contributed to the development of Cotiviti's Healthcare Engagement Hub application, collaborating with cross-functional teams.",
+          "Developed and integrated user interfaces using Angular and backend APIs using .NET 8 and .NET 10.",
+          "Conducted code reviews to maintain code quality, consistency, and development standards.",
+          "Optimized SQL queries to improve database performance and application efficiency.",
+          "Identified, troubleshot, and resolved software bugs to improve application stability and reliability."
+        ]
       },
       {
         title: "Trainee",
         duration: "May 2025 - July 2025",
-        details: []
+        details: [
+          "Completed a comprehensive trainee program gaining hands-on experience in C#, .NET, Java, Spring Boot, QA practices, DevOps tools, and frontend frameworks including Angular and React."
+        ]
       }
     ]
   },
